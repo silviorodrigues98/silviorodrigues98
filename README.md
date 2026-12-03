@@ -42,15 +42,15 @@ Um agente autônomo em Python construído para eliminar "ghost jobs" e vagas exp
 
 ---
 
-## 🛠️ Stack Tecnológica & Domínios de Domínio
+## 🛠️ Stack Tecnológica & Domínios
 
-| Domínio | Tecnologias & Ferramentas |
+| Domínio | Tecnologias & Ferramentas Comprovadas |
 | :--- | :--- |
-| **Linguagens** | Python (3.11+), TypeScript, Go, C# / .NET, C++ |
-| **Automação & Agentes** | Playwright, Puppeteer Stealth, CDP (Chrome DevTools Protocol), Hermes Agent, Crons |
-| **Back-end & Web** | Node.js, Express, REST APIs, JSON/SQLite State Management |
-| **Infraestrutura** | Docker, AWS, Azure, Linux (Bash / MSYS), Git & GitHub Actions |
-| **Produtividade & Integração** | Telegram Bot API, Notion API, Todoist API, Google Workspace APIs |
+| **Linguagens** | Python (3.11+), TypeScript, JavaScript (ES6+) |
+| **Automação & Agentes** | Playwright, Puppeteer Stealth, CDP (Chrome DevTools Protocol), Hermes Agent, Crons Resilientes |
+| **Front-end & UI** | React 18, Vite, Mantine UI, Recharts, Tailwind CSS, Storybook |
+| **Back-end & APIs** | Node.js, Express, REST APIs, SQLite, State Management em JSON |
+| **Infraestrutura & Ferramentas** | Git, GitHub Actions, Docker, Vercel, Linux / Bash (MSYS) |
 
 ---
 
