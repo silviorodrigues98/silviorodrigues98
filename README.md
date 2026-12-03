@@ -19,6 +19,29 @@
 
 ---
 
+## 🤖 Flagship Project: Curadoria Tech (`@curadoria_tech_bot`)
+
+> **O bot de vagas remotas definitivo para desenvolvedores no Brasil.**
+
+Um agente autônomo em Python construído para eliminar "ghost jobs" e vagas expiradas, entregando oportunidades 100% remotas verificadas diretamente no Telegram.
+
+<p align="center">
+  <a href="https://t.me/curadoria_tech_bot">
+    <img src="https://img.shields.io/badge/👉_Acessar_Bot_no_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Curadoria Tech Bot"/>
+  </a>
+  <a href="https://github.com/silviorodrigues98/curadoria-tech-public">
+    <img src="https://img.shields.io/badge/📦_Repositório_Público-333333?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Público"/>
+  </a>
+</p>
+
+### ⚙️ Arquitetura & Engenharia por Trás do Bot
+- **Descoberta Multi-Fonte:** Coletores otimizados via RSS/JSON e scraping direcionado em agregadores e portais corporativos.
+- **Verificação Ativa via CDP:** Motor que abre cada link em navegador automatizado para testar sinais de encerramento em tempo real.
+- **Matching Inteligente:** Classificação estricta por área, nível e escopo geográfico (`br` / `global`).
+- **Orquestração Resiliente:** Crons autônomos executando loops de reposição, verificação e dreno com auditoria contínua.
+
+---
+
 <!-- START DYNAMIC -->
 
 <div align="center">
