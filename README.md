@@ -44,6 +44,8 @@ Um agente autônomo em Python construído para eliminar "ghost jobs" e vagas exp
 
 ## 🛠️ Stack Tecnológica & Domínios
 
+> *Tecnologias e ferramentas validadas em mais de 100 repositórios (entre públicos e privados).*
+
 | Domínio | Tecnologias & Ferramentas Comprovadas |
 | :--- | :--- |
 | **Linguagens** | Python (3.11+), TypeScript, JavaScript (ES6+) |
