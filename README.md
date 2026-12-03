@@ -29,7 +29,7 @@ Um agente autônomo em Python construído para eliminar "ghost jobs" e vagas exp
   <a href="https://t.me/curadoria_tech_bot">
     <img src="https://img.shields.io/badge/👉_Acessar_Bot_no_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Curadoria Tech Bot"/>
   </a>
-  <a href="https://github.com/silviorodrigues98/curadoria-tech-public">
+  <a href="https://github.com/silviorodrigues98/curadoria-tech">
     <img src="https://img.shields.io/badge/📦_Repositório_Público-333333?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Público"/>
   </a>
 </p>
