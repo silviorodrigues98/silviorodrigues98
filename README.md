@@ -15,8 +15,6 @@
 
 *Projetando e desenvolvendo ecossistemas autônomos escaláveis, pipelines de alta resiliência e agentes de inteligência artificial aplicados.*
 
-</div>
-
 ---
 
 ## 🚀 Flagship Project: Curadoria Tech (`@curadoria_tech_bot`)
@@ -71,3 +69,5 @@ Um agente autônomo em Python construído para eliminar "ghost jobs" e vagas exp
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=silviorodrigues98&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
+</div>
