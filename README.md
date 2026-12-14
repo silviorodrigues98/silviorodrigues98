@@ -2,7 +2,7 @@
 ### Desenvolvedor de sistemas e criador do OtimizAI
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-silviorodrigues98-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/silviorodrigues98/)
-[![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail)](mailto:silvio.rodrigues.correa@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail)](mailto:silviorodrigues98@hotmail.com)
 
 Desenvolvo software com **C#/.NET** no trabalho e, fora do expediente, construo produtos próprios.
 Meu foco é **automação e agentes de IA** com Python e TypeScript — e a base em eletrônica e IoT
