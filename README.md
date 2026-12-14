@@ -4,9 +4,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-silviorodrigues98-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/silviorodrigues98/)
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail)](mailto:silviorodrigues98@hotmail.com)
 
-Desenvolvo software com **C#/.NET** no trabalho e, fora do expediente, construo produtos próprios.
-Meu foco é **automação e agentes de IA** com Python e TypeScript — e a base em eletrônica e IoT
-(ESP32, Arduino) é de onde veio meu jeito de construir: hardware e software resolvendo problema real.
+Minha força é **automação e agentes de IA**: pego um processo manual e entrego um sistema que roda
+sozinho, com Python e TypeScript. No trabalho desenvolvo com **C#/.NET** orquestrando IA no dia a dia,
+e fora do expediente construo produtos próprios. A base em eletrônica e IoT (ESP32, Arduino) é de onde
+veio meu jeito de construir: hardware e software resolvendo problema real.
 
 ## 🚀 Agora: relançando o OtimizAI
 
@@ -16,12 +17,6 @@ a versão otimizada — com **prévia gratuita** antes do pagamento via Pix.
 
 Nasceu da minha própria experiência de ser reprovado por robô antes de qualquer humano ver meu currículo.
 Construído de ponta a ponta: **Next.js/TypeScript, OpenAI, Supabase, Mercado Pago e Vercel**.
-
-## 🧰 Outros projetos
-
-- **utility-hub** — extensão Chrome de produtividade (auto-reload, keep-alive).
-- **easy-bus** — monitoramento de transporte público em tempo real.
-- **useful-scripts** — scripts de automação e manutenção de sistemas.
 
 ## 🛠️ Stack
 
