@@ -19,8 +19,6 @@ Construído de ponta a ponta: **Next.js/TypeScript, OpenAI, Supabase, Mercado Pa
 
 ## 🧰 Outros projetos
 
-- **Curadoria Tech** — bot no Telegram que verificava vagas remotas de tech ainda abertas antes de
-  enviar (projeto pausado). Automação multi-fonte, verificação em navegador real e matching por perfil.
 - **utility-hub** — extensão Chrome de produtividade (auto-reload, keep-alive).
 - **easy-bus** — monitoramento de transporte público em tempo real.
 - **useful-scripts** — scripts de automação e manutenção de sistemas.
