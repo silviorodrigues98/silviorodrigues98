@@ -9,11 +9,11 @@ sozinho, com Python e TypeScript. No trabalho desenvolvo com **C#/.NET** orquest
 e fora do expediente construo produtos próprios. A base em eletrônica e IoT (ESP32, Arduino) é de onde
 veio meu jeito de construir: hardware e software resolvendo problema real.
 
-## 🚀 Agora: relançando o OtimizAI
+## 🚀 Agora: OtimizAI no ar
 
 **OtimizAI** é uma ferramenta que usa IA para adaptar o currículo à vaga: compara o currículo com a
 descrição da vaga, mostra o score de compatibilidade com o ATS e as palavras-chave faltantes, e gera
-a versão otimizada — com **prévia gratuita** antes do pagamento via Pix.
+a versão otimizada — com **prévia gratuita** antes do pagamento via Pix, **R$ 4,90 por currículo**: https://otimizai.vercel.app/app
 
 Nasceu da minha própria experiência de ser reprovado por robô antes de qualquer humano ver meu currículo.
 Construído de ponta a ponta: **Next.js/TypeScript, OpenAI, Supabase, Mercado Pago e Vercel**.
