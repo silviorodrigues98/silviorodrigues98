@@ -1,22 +1,19 @@
 # ⚡ SILVIO RODRIGUES
-### Desenvolvedor de sistemas e criador do OtimizAI
+### Automação e agentes de IA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-silviorodrigues98-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/silviorodrigues98/)
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail)](mailto:silviorodrigues98@hotmail.com)
 
 Minha força é **automação e agentes de IA**: pego um processo manual e entrego um sistema que roda
 sozinho, com Python e TypeScript. No trabalho desenvolvo com **C#/.NET** orquestrando IA no dia a dia,
-e fora do expediente construo produtos próprios. A base em eletrônica e IoT (ESP32, Arduino) é de onde
+e fora do expediente automatizo o que me cerca. A base em eletrônica e IoT (ESP32, Arduino) é de onde
 veio meu jeito de construir: hardware e software resolvendo problema real.
 
-## 🚀 Agora: OtimizAI no ar
+## 🤖 Bastidor de automações
 
-**OtimizAI** é uma ferramenta que usa IA para adaptar o currículo à vaga: compara o currículo com a
-descrição da vaga, mostra o score de compatibilidade com o ATS e as palavras-chave faltantes, e gera
-a versão otimizada — com **prévia gratuita** antes do pagamento via Pix, **R$ 4,90 por currículo**: https://otimizai.vercel.app/app
-
-Nasceu da minha própria experiência de ser reprovado por robô antes de qualquer humano ver meu currículo.
-Construído de ponta a ponta: **Next.js/TypeScript, OpenAI, Supabase, Mercado Pago e Vercel**.
+Meu foco é automatizar processo real com agente que sabe onde parar: prepara, pede aprovação,
+executa e verifica. Menos ferramenta nova, mais consolidação do que já devolve tempo —
+regra simples: se o ganho não paga o custo de manter, não entra.
 
 ## 🛠️ Stack
 
