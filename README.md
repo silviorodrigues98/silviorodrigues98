@@ -39,9 +39,11 @@ O coração dele é uma **central de conhecimento compartilhada entre minhas IAs
 
 ## 🎓 Formação
 
-- Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio
-- Pós-graduação em Engenharia de Computação — UNINTER
-- Pós-graduação em Cybersecurity — UNINTER
+🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio
+
+🎓 Pós-graduação em Engenharia de Computação — UNINTER
+
+🎓 Pós-graduação em Cybersecurity — UNINTER
 
 ---
 
